@@ -1,0 +1,19 @@
+{
+ "n_cells": 40,
+ "n_days": 84,
+ "test_decisions": 13400,
+ "forecast_and_conformal": {
+  "coverage_1h": 0.8977611940298508,
+  "interval_halfwidth_1h": 6.695347052507703,
+  "smape_1h": 14.970649854274692,
+  "coverage_24h": 0.8983173076923077,
+  "interval_halfwidth_24h": 6.7663032779275305,
+  "smape_24h": 15.0993604248911
+ },
+ "anomaly_threshold": 0.5494124409754718,
+ "agent_escalations_at_tau40": {
+  "escalations": 1359,
+  "true_anomaly_hours": 278,
+  "escalated_true_anomalies": 263
+ }
+}

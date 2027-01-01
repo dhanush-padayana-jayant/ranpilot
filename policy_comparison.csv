@@ -1,0 +1,21 @@
+policy,tau_sleep,energy_saved_pct,sleep_hours_pct,sla_violation_pct_of_all_hours,sla_violation_pct_of_sleep_hours,violations,anomaly_hours_while_asleep
+point forecast only,20,14.197,35.493,0.007,0.021,1,145
+point + anomaly check (rApp),20,13.146,32.866,0.000,0.000,0,6
+conformal-guarded (no agent),20,13.146,32.866,0.000,0.000,0,6
+"copilot agent (verified, traced)",20,13.146,32.866,0.000,0.000,0,6
+point forecast only,30,22.319,55.799,0.015,0.027,2,187
+point + anomaly check (rApp),30,21.146,52.866,0.000,0.000,0,14
+conformal-guarded (no agent),30,21.146,52.866,0.000,0.000,0,14
+"copilot agent (verified, traced)",30,21.146,52.866,0.000,0.000,0,14
+point forecast only,40,27.430,68.575,0.037,0.054,5,215
+point + anomaly check (rApp),40,26.078,65.194,0.022,0.034,3,15
+conformal-guarded (no agent),40,26.078,65.194,0.022,0.034,3,15
+"copilot agent (verified, traced)",40,26.078,65.194,0.022,0.034,3,15
+point forecast only,50,31.576,78.940,1.940,2.458,260,228
+point + anomaly check (rApp),50,30.021,75.052,1.806,2.406,242,15
+conformal-guarded (no agent),50,27.519,68.799,0.149,0.217,20,15
+"copilot agent (verified, traced)",50,27.519,68.799,0.149,0.217,20,15
+point forecast only,60,34.770,86.925,8.425,9.693,1129,244
+point + anomaly check (rApp),60,32.734,81.836,7.246,8.855,971,15
+conformal-guarded (no agent),60,27.519,68.799,0.149,0.217,20,15
+"copilot agent (verified, traced)",60,27.519,68.799,0.149,0.217,20,15
